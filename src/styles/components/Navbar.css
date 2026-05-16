@@ -1,8 +1,21 @@
-nav{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-size: large;
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    padding: 1rem 2rem;
+}
+
+nav a {
     color: white;
-    background-color: black;
+    text-decoration: none;
+    margin-right: 20px;
+    transition: transform 0.2s;
+}
+
+nav a:hover {
+    transform: scale(1.2, 1.2);
 }

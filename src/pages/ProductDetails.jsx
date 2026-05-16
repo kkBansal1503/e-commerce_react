@@ -1,24 +1,33 @@
 import products from "../data/products.json";
-import { useParams } from "react-router-dom";
+import { useContext, useEffect, useState } from "react";
+import { fetchProducts } from "../services/api.js";
+import { useParams, Link } from "react-router-dom";
+import "../styles/pages/ProductDetails.css";
+import { ProductContext } from "../context/ProductContext.jsx"
 
 function ProductDetails() {
     const { slug } = useParams();
 
-    const products = [
-        { id: 1, name: "Smartphone", price: "$499", slug: "smartphone" },
-        { id: 2, name: "Laptop", price: "$999", slug: "laptop" },
-        { id: 3, name: "Headphones", price: "$199", slug: "headphones" },
-    ]
+    const { products, loading } = useContext(ProductContext);
+    const product = products.find(
+        p => p.slug === slug
+    );
 
-    const product = products.find(p => p.slug === slug);
+    if (loading) return <h1>Loading...</h1>
 
     if (!product) return <h1>Product not found</h1>
 
     return (
-        <div>
-            <h1>{product.name}</h1>
-            <p>Price: {product.price}</p>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur commodo.</p>
+        <div className="product-details">
+            <div className="product-details-image">
+                <img src={product.image} alt={product.name} />
+            </div>
+            <div className="product-details-content">
+                <h1>{product.name}</h1>
+                <p>Price: {product.price}</p>
+                <p>{product.description}</p>
+                <Link to="/products">Back To Products</Link>
+            </div>
         </div>
     );
 

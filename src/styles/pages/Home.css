@@ -1,0 +1,49 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+
+    background: white;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hero {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.hero:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    color: #666;
+}
+
+/* FEATURED */
+.featured h2 {
+    margin-bottom: 15px;
+}
+
+.featured-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

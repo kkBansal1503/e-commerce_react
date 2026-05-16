@@ -1,0 +1,66 @@
+/* remove link default styles */
+.product-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* base card */
+.product-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+}
+
+/* hover effect on entire tile */
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* image */
+.product-card-image {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+
+    background: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* content */
+.product-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.product-card h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.product-card p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
