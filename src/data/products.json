@@ -1,0 +1,32 @@
+[
+  { "id": 1, "name": "iPhone 14", "price": 79999, "slug": "iphone-14" },
+  { "id": 2, "name": "iPhone 15", "price": 89999, "slug": "iphone-15" },
+  { "id": 3, "name": "Samsung Galaxy S23", "price": 69999, "slug": "samsung-galaxy-s23" },
+  { "id": 4, "name": "Samsung Galaxy S24", "price": 79999, "slug": "samsung-galaxy-s24" },
+  { "id": 5, "name": "OnePlus 11", "price": 56999, "slug": "oneplus-11" },
+  { "id": 6, "name": "OnePlus 12", "price": 64999, "slug": "oneplus-12" },
+  { "id": 7, "name": "Google Pixel 7", "price": 59999, "slug": "google-pixel-7" },
+  { "id": 8, "name": "Google Pixel 8", "price": 69999, "slug": "google-pixel-8" },
+  { "id": 9, "name": "Xiaomi 13 Pro", "price": 74999, "slug": "xiaomi-13-pro" },
+  { "id": 10, "name": "Xiaomi 14", "price": 79999, "slug": "xiaomi-14" },
+
+  { "id": 11, "name": "MacBook Air M2", "price": 114999, "slug": "macbook-air-m2" },
+  { "id": 12, "name": "MacBook Pro M3", "price": 169999, "slug": "macbook-pro-m3" },
+  { "id": 13, "name": "Dell XPS 13", "price": 124999, "slug": "dell-xps-13" },
+  { "id": 14, "name": "HP Spectre x360", "price": 119999, "slug": "hp-spectre-x360" },
+  { "id": 15, "name": "Lenovo ThinkPad X1", "price": 129999, "slug": "lenovo-thinkpad-x1" },
+
+  { "id": 16, "name": "iPad Air", "price": 59999, "slug": "ipad-air" },
+  { "id": 17, "name": "iPad Pro", "price": 89999, "slug": "ipad-pro" },
+  { "id": 18, "name": "Samsung Galaxy Tab S9", "price": 72999, "slug": "samsung-galaxy-tab-s9" },
+
+  { "id": 19, "name": "Sony WH-1000XM5", "price": 29999, "slug": "sony-wh-1000xm5" },
+  { "id": 20, "name": "Apple AirPods Pro", "price": 24999, "slug": "airpods-pro" },
+  { "id": 21, "name": "Boat Rockerz 550", "price": 1999, "slug": "boat-rockerz-550" },
+
+  { "id": 22, "name": "Apple Watch Series 9", "price": 41999, "slug": "apple-watch-series-9" },
+  { "id": 23, "name": "Samsung Galaxy Watch 6", "price": 32999, "slug": "galaxy-watch-6" },
+
+  { "id": 24, "name": "Logitech MX Master 3S", "price": 9999, "slug": "logitech-mx-master-3s" },
+  { "id": 25, "name": "Mechanical Keyboard RK61", "price": 4999, "slug": "rk61-keyboard" }
+]
